@@ -6,15 +6,15 @@ const Hero = () => {
   return ( 
     <div className='hero'>
         <div className="left">
-            <span className='title'>TASTE THE BEST KFC CHICKEN</span>
-            <p>kentucky Fried Chicken (KFC), founded by Harland Sanders in 1930, is a 
+            <h1 className='title'>TASTE THE BEST <br /> <span>KFC CHICKEN</span></h1>
+            <p>Kentucky Fried Chicken (KFC), founded by Harland Sanders in 1930, is a 
                 globally recognized fast-food chain renowned for its signature fried 
                 chicken, which is seasoned with a secret blend of 11 herbs and spices 
-                developed by Sanders himself. The company's jounery began with a 
-                roadside restaurant in Corbin, Kentucky, during the Greate Depression, 
+                developed by Sanders himself. The company's journey began with a 
+                roadside restaurant in Corbin, Kentucky, during the Great Depression, 
                 and it officially launched its franchising model in 1952, marking the 
-                beginning of its rapid expansion across the united sates. KFC's 
-                iconic brand identify, anchored by the image of Colonel Sanders and 
+                beginning of its rapid expansion across the United States. KFC's 
+                iconic brand identity, anchored by the image of Colonel Sanders and 
                 marketing strategy, contributing significantly to its widespread 
                 recognition and enduring appeal.
             </p>
