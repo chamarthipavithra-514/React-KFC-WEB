@@ -32,6 +32,7 @@ const Hero = () => {
         </div>
         <div className="right">
             <img src={kfc} alt="" />
+            
         </div>
     </div>
   )
